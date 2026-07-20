@@ -1,0 +1,15 @@
+/vendor
+/node_modules
+/.env
+/storage/*.key
+/public/hot
+/public/storage
+/public/build
+.phpunit.result.cache
+Homestead.json
+Homestead.yaml
+npm-debug.log
+yarn-error.log
+/.fleet
+/.idea
+/.vscode
